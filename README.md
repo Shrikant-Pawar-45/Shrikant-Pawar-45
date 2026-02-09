@@ -1,119 +1,27 @@
-# 👋 Hi, I'm Shrikant Pawar
+# 💫 About Me:
+🔭 I’m currently working on AI-driven and full-stack software projects, including real-time computer vision systems, chatbot applications, and a portfolio web application with a custom CMS backend.<br><br>👯 I’m looking to collaborate on machine learning, computer vision, AI-powered web applications, and research-oriented projects that solve real-world problems.<br><br>🤝 I’m looking for help with advancing my skills in large-scale system design, model optimization, and deploying production-ready AI applications.<br><br>🌱 I’m currently learning advanced machine learning techniques, computer vision, large language models (LLMs), and backend system development.<br><br>💬 Ask me about Python, Machine Learning, Computer Vision (OpenCV, MediaPipe, TensorFlow), Spring Boot, REST APIs, and building end-to-end projects.<br><br>⚡ Fun fact I’ve worked on multilingual real-time hand gesture recognition and can overlay gesture labels in Japanese scripts and Marathi directly on live video streams.<br>
 
-🤖 **Machine Learning & Software Developer (Junior)**  
-🎓 B.Tech CSE Student | 💡 AI & Computer Vision Enthusiast  
 
----
+## 🌐 Socials:
+[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/srikant.pawar.9279) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/srikant.pawar-45) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/shrikantpawar-developer) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:shrikantpawar493@gmail.com) 
 
-## 🚀 About Me
-- 🎓 Pursuing **B.Tech in Computer Science & Engineering** at Sanjivani University
-- 🤖 Interested in **AI, Machine Learning & Computer Vision**
-- 🧠 Enjoy building **real-world, data-driven applications**
-- 🧪 Worked on **research-oriented & real-time interactive systems**
-- 🌍 Open to **Remote Opportunities**
+# 💻 Tech Stack:
+![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Swift](https://img.shields.io/badge/swift-F54A2A?style=for-the-badge&logo=swift&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Vue.js](https://img.shields.io/badge/vue.js-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D) ![Apache Maven](https://img.shields.io/badge/Apache%20Maven-C71A36?style=for-the-badge&logo=Apache%20Maven&logoColor=white) ![Apache Tomcat](https://img.shields.io/badge/apache%20tomcat-%23F8DC75.svg?style=for-the-badge&logo=apache-tomcat&logoColor=black) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.vercel.app/api?username=Shrikant-Pawar-45&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
+![](https://nirzak-streak-stats.vercel.app/?user=Shrikant-Pawar-45&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=Shrikant-Pawar-45&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
----
+## 🏆 GitHub Trophies
+![](https://github-profile-trophy.vercel.app/?username=Shrikant-Pawar-45&theme=radical&no-frame=false&no-bg=false&margin-w=4)
 
-## 🎓 Education
-- **B.Tech – Computer Science & Engineering**  
-  Sanjivani University, Kopargaon (2024 – 2027) | GPA: **8.2**
+### ✍️ Random Dev Quote
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=gruvbox)
 
-- **Diploma – Computer Engineering**  
-  Gautam Polytechnic Institute, Kopargaon (2021 – 2024) | GPA: **8.3**
-
----
-
-## 🧰 Tech Stack
-
-### 👨‍💻 Programming Languages
-![C](https://img.shields.io/badge/C-blue)
-![C++](https://img.shields.io/badge/C++-blue?logo=cplusplus)
-![Java](https://img.shields.io/badge/Java-orange?logo=java)
-![Python](https://img.shields.io/badge/Python-blue?logo=python)
-![Dart](https://img.shields.io/badge/Dart-blue?logo=dart)
-
-### ⚙️ Web & Backend
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-green?logo=springboot)
-![Node.js](https://img.shields.io/badge/Node.js-green?logo=node.js)
-![REST API](https://img.shields.io/badge/REST_API-lightgrey)
-
-### 🤖 AI & Computer Vision
-![TensorFlow](https://img.shields.io/badge/TensorFlow-orange?logo=tensorflow)
-![OpenCV](https://img.shields.io/badge/OpenCV-blue?logo=opencv)
-![MediaPipe](https://img.shields.io/badge/MediaPipe-red)
-![CNN](https://img.shields.io/badge/CNN-purple)
-
-### 🗄️ Databases & Deployment
-![MongoDB](https://img.shields.io/badge/MongoDB-green?logo=mongodb)
-![Firebase](https://img.shields.io/badge/Firebase-yellow?logo=firebase)
-![Vercel](https://img.shields.io/badge/Vercel-black?logo=vercel)
-![Render](https://img.shields.io/badge/Render-black)
-![Streamlit](https://img.shields.io/badge/Streamlit-red?logo=streamlit)
+### 🔝 Top Contributed Repo
+![](https://github-contributor-stats.vercel.app/api?username=Shrikant-Pawar-45&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
 ---
+[![](https://visitcount.itsvg.in/api?id=Shrikant-Pawar-45&icon=0&color=0)](https://visitcount.itsvg.in)
 
-## 🧪 Projects
-
-### 📌 Portfolio Web Application with Custom CMS
-- Full-stack portfolio with **secure admin dashboard**
-- Implemented **CRUD operations**
-- Backend built using **Spring Boot REST APIs**
-
-### 🌾 MandiBot — Your Mandi Price Assistant
-- Streamlit-based chatbot using **Govt. of India datasets**
-- Implemented **fuzzy matching & semantic search**
-- Deployed with **CI/CD using GitHub**
-
-### 🧠 Gemini Hallucination Evaluator
-- Responsive web app for **AI-generated image gallery**
-- Built using **React, Firebase, Spring Boot**
-- Showcased **prompt-to-image AI workflows**
-
-### ✋ Real-Time Hand Gesture Recognition
-- Used **OpenCV, MediaPipe & TensorFlow**
-- Real-time gesture classification via webcam
-- Multilingual label overlay (Japanese, Marathi, English)
-
----
-
-## 🧑‍💻 Experience
-
-### 🔬 Research Intern  
-**National Chung Cheng University, Taiwan (Remote)**  
-*(Apr 2025 – Sep 2025)*
-
-- Worked on **Skin Cancer Detection** using **Hyperspectral Imaging**
-- Analyzed real-world HSI datasets
-- Built AI models for **early detection & classification**
-
----
-
-## 📜 Certifications
-- Java DSA – Scaler
-- Introduction to Large Language Models – NPTEL
-- Artificial Intelligence with Machine Learning – Oracle
-- Japanese for Absolute Beginners – LinkedIn
-
----
-
-## 🌐 Languages
-- 🇯🇵 Japanese  
-- 🇬🇧 English  
-- 🇮🇳 Marathi  
-
----
-
-## 🌐 Connect With Me
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?logo=linkedin)](https://linkedin.com)
-[![GitHub](https://img.shields.io/badge/GitHub-black?logo=github)](https://github.com)
-[![Email](https://img.shields.io/badge/Email-red?logo=gmail)](mailto:shrikantpawar493@gmail.com)
-
----
-
-## 📊 GitHub Stats
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=dark)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=dark)
-
----
-
-![Profile Views](https://komarev.com/ghpvc/?username=YOUR_USERNAME&color=blue)
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
